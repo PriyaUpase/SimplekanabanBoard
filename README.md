@@ -4,7 +4,7 @@ A simple and responsive Kanban Board built using **HTML, CSS, and JavaScript** t
 
 ## 🚀 Live Demo
 
-https://priyaupase.github.io/SimplekanabanBoard/
+
 
 ## ✨ Features
 

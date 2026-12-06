@@ -2,7 +2,7 @@
 
 A simple and responsive Kanban Board built using **HTML, CSS, and JavaScript** to organize and manage daily tasks.
 
-## 🚀 Live Demo
+
 
 ## 🚀 Live Demo
 
